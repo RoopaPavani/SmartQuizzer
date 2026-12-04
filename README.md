@@ -1,163 +1,121 @@
 
-🧠 SmartQuizzer – Adaptive AI-Based Quiz Generator
+# 🧠 SmartQuizzer
+## Adaptive AI-Based Quiz Generator
 
-An interactive AI-powered quiz application built using Python and Streamlit, designed to evaluate learners through adaptive, difficulty-based quizzes.
-Users can upload study material, select quiz difficulty levels, attempt timed questions, and view performance insights.
+SmartQuizzer is an AI-powered quiz generation application developed using Python and Streamlit. It helps students test their knowledge by generating multiple-choice questions from uploaded study materials.
 
-🎯 Project Objective
+## 🎯 Project Objective
 
-The objective of SmartQuizzer is to build an intelligent quiz system that:
+The main objective of SmartQuizzer is to make learning easier and more interactive through AI-generated quizzes, difficulty-based questions, instant feedback, and performance analysis.
 
-Assesses user knowledge using MCQ-based quizzes
+## 🚀 Features
 
-Provides difficulty-wise evaluation (Easy, Medium, Difficult)
+- 📄 Upload study materials (PDF and TXT)
+- 🤖 Generate MCQs from uploaded content using AI
+- 🎚 Select difficulty levels (Easy, Medium, Hard)
+- 👤 Enter user details
+- ⏳ 30-minute overall quiz countdown
+- ⚡ Automatic submission when the timer expires
+- ✅ Multiple-choice questions
+- 💡 AI-generated answer explanations
+- 📊 Score calculation and performance analysis
+- 🏆 Achievement badges
 
-Enhances learning by giving instant feedback and explanations
+## 🛠 Technologies Used
 
-Offers a smooth and interactive quiz experience
+- Python
+- Streamlit
+- OpenAI API
+- PyPDF2
+- python-docx
+- Pandas
+- Plotly
+- Python-dotenv
 
-🚀 Features
-
-📄 Upload study material (PDF / TXT)
-
-👤 User details input (Name & Email)
-
-🎚 Difficulty selection (Easy / Medium / Difficult)
-
-⏱ Time-limited questions
-
-✅ Multiple-choice questions
-
-📊 Scoreboard and performance summary
-
-🤖 AI-based answer explanation (OpenAI API)
-
-🎈 Interactive Streamlit UI
-
-🛠 Technologies Used
-
-Python
-
-Streamlit
-
-OpenAI API
-
-dotenv
-
-Session State Management
 ## 📁 Project Structure
 
 ```text
 SmartQuizzer/
-├── app.py                     # Main Streamlit application
-├── README.md                  # Documentation
-├── requirements.txt           # Python dependencies
-└── .env                       # API key configuration
+│
+├── app.py
+├── requirements.txt
+└── README.md
 ```
 
-⚙️ Installation & Setup
+## ⚙️ Installation and Setup
 
+### 1. Clone the Repository
 
-##1️⃣ Clone Repository
-
-
+```bash
 git clone https://github.com/RoopaPavani/SmartQuizzer.git
 cd SmartQuizzer
+```
 
- ##2️⃣ Create Virtual Environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### Activate the virtual environment
+### 3. Activate the Environment
 
-**Windows**
+**Windows:**
+
 ```bash
 venv\Scripts\activate
 ```
 
-**Mac / Linux**
+**Mac/Linux:**
+
 ```bash
 source venv/bin/activate
 ```
 
----
-
-## 3️⃣ Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
----
+### 5. Configure OpenAI API Key
 
-## 4️⃣ Environment Variables
+Create a `.env` file in the project folder and add:
 
-Create a `.env` file in the project root and add:
-
-```env
+```text
 OPENAI_API_KEY=your_openai_api_key
 ```
 
----
+Keep your API key private. Do not upload the `.env` file to GitHub.
 
-## ▶️ Run the Application
+### 6. Run the Application
 
 ```bash
-streamlit run smartquizzer_streamlit.py
+python -m streamlit run app.py
 ```
 
-Open in browser:
+## 🎮 How to Use
 
-```
-http://localhost:8501
-```
+1. Run the SmartQuizzer application.
+2. Enter your name and email.
+3. Upload your study material.
+4. Select the required difficulty level.
+5. Generate quiz questions.
+6. Answer the questions within the overall time limit.
+7. View your final score and performance analysis.
 
+## 🔮 Future Enhancements
 
-🎮 How to Use
+- Topic-wise performance analytics
+- Database integration
+- Personalized learning recommendations
+- Advanced adaptive difficulty system
 
-Enter Name and Email
+## 📄 License
 
-Upload study material
+This project is developed for educational and academic purposes.
 
-Select difficulty level
+## 🙌 Acknowledgements
 
-Answer quiz questions within the given time
-
-View score and explanations
-
-
-📊 Evaluation Highlights
-
-Clean and modular code
-
-Streamlit-based UI
-
-AI integration for explanations
-
-Difficulty-based quiz structure
-
-GitHub-ready documentation
-
-🔮 Future Enhancements
-
-Automatic question generation from uploaded content
-
-Topic-wise analytics
-
-Database integration
-
-Fully adaptive difficulty engine
-
-📄 License
-
-This project is for educational and academic purposes.
-
-🙌 Acknowledgements
-
-Streamlit Documentation
-
-OpenAI API
-
-Infosys Virtual Internship Program
+- Streamlit Documentation
+- OpenAI API
+- Infosys Springboard Virtual Internship Program
