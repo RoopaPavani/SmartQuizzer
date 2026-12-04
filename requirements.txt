@@ -1,7 +1,8 @@
+
 streamlit
 openai
 PyPDF2
 python-docx
-python-dotenv
 pandas
 plotly
+python-dotenv
